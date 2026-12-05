@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  --bs-warm-white: #FFF9FC;
+  --bs-soft-lavender: #F3F0FF;
+  --bs-deep-navy: #171B35;
+  --bs-electric-blue: #4263EB;
+  --bs-vibrant-pink: #F5A6C8;
+  --bs-deep-pink: #E84D91;
+  --bs-violet: #8957E5;
+  --bs-cyan: #43C6D9;
+  --bs-coral: #FF8066;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+html.large-text {
+  font-size: 19px;
+}
+
+body {
+  font-family: "DM Sans", "Noto Sans Devanagari", "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+  background-color: var(--bs-warm-white);
+  color: var(--bs-deep-navy);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", "Noto Sans Bengali", system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bs-hero-gradient {
+  background: linear-gradient(135deg, #FFF9FC 0%, #F3F0FF 48%, #FCE7F3 100%);
+}
+
+.bs-brand-gradient {
+  background: linear-gradient(135deg, #4263EB 0%, #8957E5 55%, #E84D91 100%);
+}
+
+.bs-accent-bar {
+  background: linear-gradient(90deg, #4263EB 0%, #8957E5 40%, #E84D91 75%, #43C6D9 100%);
+}
+
+/* High contrast mode: strengthens surfaces and borders without breaking button contrast */
+html.high-contrast body {
+  background-color: #FFFFFF;
+  color: #090B17;
+}
+
+html.high-contrast .bs-hero-gradient {
+  background: #FFFFFF;
+}
+
+html.high-contrast .bs-card {
+  background-color: #FFFFFF;
+  border-color: #171B35 !important;
+  border-width: 2px !important;
+  box-shadow: none !important;
+}
+
+html.high-contrast a:focus-visible,
+html.high-contrast button:focus-visible,
+html.high-contrast input:focus-visible,
+html.high-contrast textarea:focus-visible,
+html.high-contrast select:focus-visible {
+  outline: 3px solid #4263EB;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

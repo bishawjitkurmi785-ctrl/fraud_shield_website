@@ -1,0 +1,6 @@
+{
+  "name": "BachavSaathi — Your Digital Safety Companion",
+  "description": "Stop. Understand. Verify. Stay Safe. An AI-powered digital safety companion helping Indian families understand scams, recognise psychological manipulation, verify suspicious UPI or message requests, and act safely.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
